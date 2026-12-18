@@ -1,0 +1,40 @@
+{
+  "dependencies": {
+    "@hatch/space-sdk": "file:/opt/hatch/skills/spaces/ts-runtime/dist/space-sdk.tgz",
+    "@tanstack/react-query": "5.100.10",
+    "@types/three": "file:/home/hatch/workspace/space-deps/coastal-port-tycoon/0949b6b9c92afb390263b65b169be246db58fba7fd7efc26e98a92a8f7c0e4adb6b3dc3b478567037af326c7bc90756fbb32dc4f1f828cd0acd8d61ed10140ca.tgz",
+    "drizzle-orm": "0.45.2",
+    "lucide-react": "file:/home/hatch/workspace/space-deps/coastal-port-tycoon/dbcbef5279ca43f741c22090b70270ed06ae62713bc9dd82ca9e2d4d3269be0957e043296df95c74182b813a17da3ef507762fba02bf347dc119493e13fa7f17.tgz",
+    "react": "19.2.5",
+    "react-dom": "19.2.5",
+    "recharts": "2.15.3",
+    "three": "file:/home/hatch/workspace/space-deps/coastal-port-tycoon/1502be2c4a587347c10fe27c83aa12132c8dce3a7e43b2acd42e7af1659aa0c44b5be4e434d5a67a759e1a0263575d3919dfa9ff6aa5d5972362f3623d9061b9.tgz",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.2",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "tailwindcss": "4.1.13",
+    "tailwindcss-safe-area": "1.3.0",
+    "typescript": "5.6.3"
+  },
+  "name": "hatch-ts-space-coastal-port-tycoon",
+  "overrides": {
+    "@tweenjs/tween.js": "file:/home/hatch/workspace/space-deps/coastal-port-tycoon/bc99afbf017162e1a71766b146d3d8a1c6a0e8295b6f9612ee42cbf923bf4de545cc7a83216acd298b5cb0f3226e30f1f4ef9bbbea6c032f4d29f5a495ab2c50.tgz",
+    "@types/stats.js": "file:/home/hatch/workspace/space-deps/coastal-port-tycoon/8c806f5964a10af941a8134866dd0a02c856a6f4a3864c2412ee1951c012a00be19ab800508dadd5d5eb8d22f8c5754b0781739cfac8b17de7297165fc3b78bc.tgz",
+    "@types/webxr": "file:/home/hatch/workspace/space-deps/coastal-port-tycoon/87c7e011dfc3a684bd081ae31105d1f9d203adaa290047eee30615358dad10fc24eb4b2d3d686f64c7f8168a3915a92e43b1c56686bc59c79a5857abbcad8ebe.tgz",
+    "@webgpu/types": "file:/home/hatch/workspace/space-deps/coastal-port-tycoon/960888e216ee2dc23dba79e6d9c2ffb6f09a414e39769d3170b589879b81ffd3011af200e05f17224ee74a205e83e2b8c56198c2064a9fcd0b984448e42c684c.tgz",
+    "fflate": "file:/home/hatch/workspace/space-deps/coastal-port-tycoon/df5ccb8ce79426ab0fbc56de1f8d87b496d6b03d72ba8aa6c7caa406bdf8ac2ec56d66cdf11f30745c9da172dc4f6cccf8b8ce757671510e9eee572e6f9beea1.tgz",
+    "meshoptimizer": "file:/home/hatch/workspace/space-deps/coastal-port-tycoon/661a08a0bed3355e2ce41ebeaf1e660bffdfc3cfcf386c8dc52fc36720897a2675d9270b7d5c1113f19fb31c224e4318603e4398adbf2579c4557a8be2b17e4b.tgz"
+  },
+  "packageManager": "bun@1.3.10",
+  "private": true,
+  "scripts": {
+    "build": "bun run build:server && bun run build:client",
+    "build:client": "bun ./client/build.mjs",
+    "build:server": "cd server && bun build ./src/actions.ts --target=bun --outfile=./dist/actions.js",
+    "typecheck": "bun x tsc --noEmit -p client/tsconfig.json && bun x tsc --noEmit -p server/tsconfig.json"
+  },
+  "type": "module"
+}

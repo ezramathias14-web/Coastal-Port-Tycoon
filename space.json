@@ -1,0 +1,8 @@
+{
+  "description": "A 3D coastal port management tycoon game where the player builds docks, warehouses, markets and factories, manages workers and trucks, and grows a small harbor into a regional trade center.",
+  "entry": "client/dist/index.html",
+  "name": "Coastal Port Tycoon",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "coastal-port-tycoon"
+}

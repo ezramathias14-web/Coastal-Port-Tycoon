@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-cvm/
+app.db
+app.db-shm
+app.db-wal
+*.webp
+audits/
